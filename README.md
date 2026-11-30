@@ -134,6 +134,8 @@ Free tools to baseline your current AI visibility before optimizing.
 - [Lily Ray's LinkedIn](https://www.linkedin.com/in/lilyraynyc) — Influential voice on E-E-A-T and AEO patterns.
 - [Mike King — iPullRank](https://ipullrank.com/) — Technical SEO and generative AI research.
 - [r/SEO](https://www.reddit.com/r/SEO/) — Community discussion, with growing AEO threads.
+- [The GEO Community](https://thegeocommunity.com/) — Community for GEO practitioners with guided learning paths, technical guides, and AI search experiments.
+- [AI Search Signals Newsletter](https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7500000358623166464) — LinkedIn newsletter covering how AI search engines retrieve, rank, cite, and recommend sources.
 
 ## Talks & Podcasts
 
