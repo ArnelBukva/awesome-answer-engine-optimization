@@ -55,6 +55,7 @@ Long-form, evergreen explainers — start here.
 - [Generative Engine Optimization: Research Paper](https://arxiv.org/abs/2311.09735) — The original Princeton/Georgia Tech paper that formalized GEO. *Aggarwal et al., 2023*.
 - [E-E-A-T in the Age of AI](https://www.loudface.co/blog/eeat-in-the-age-of-ai) — How Experience, Expertise, Authoritativeness, Trust signals get re-weighted by LLM retrieval. *LoudFace*.
 - [Share of Answer: The New Keyword Ranking](https://www.loudface.co/blog/share-of-answer) — Measuring AEO success when the click is gone.
+- [Generative Engine Optimization (GEO) in Every Language](https://www.lionrapid.com/guides/generative-engine-optimization) — How AI answers pick sources in each language, GEO vs SEO, and a per-language checklist for being cited. *Lionrapid*.
 
 ## Tools & Platforms
 
