@@ -99,6 +99,7 @@ Hands-on walkthroughs.
 - [Zero-Click Content That Drives Revenue](https://www.loudface.co/blog/zero-click-content-that-drives-revenue) — Designing content for the no-click economy.
 - [How to Get Your Business Mentioned by ChatGPT](https://usemagna.com/blog/ai-search-strategies/business-mentioned-chatgpt) — *Magna*.
 - [How to Optimize for Google AI Overviews](https://usemagna.com/blog/ai-search-strategies/google-ai-overviews) — *Magna*.
+- [How Many Times Should You Ask an AI the Same Question?](https://citebrio.com/guides/ai-answer-sampling) — Why one AI answer measures nothing, how many answers a visibility figure needs, and why the prompt is the unit that counts. *Citebrio*.
 
 ## Agencies Specializing in AEO
 
