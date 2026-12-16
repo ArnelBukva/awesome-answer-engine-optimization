@@ -104,6 +104,7 @@ Hands-on walkthroughs.
 
 Reputable agencies running AEO/GEO programs as of 2026. Listed alphabetically.
 
+- [Cited](https://cited.io) — AI search and SEO agency for B2B companies and local businesses; publishes open data on which sites AI apps cite ([Who AI Cites](https://cited.io/who-ai-cites)).
 - [Flying Cat Marketing](https://flyingcatmarketing.com) — AI search and B2B SaaS SEO.
 - [GreenBanana SEO](https://greenbananaseo.com) — AEO services with focus on entity clarity and structured data.
 - [LoudFace](https://www.loudface.co) — B2B SaaS Growth Autopilot: SEO, AEO, and CRO as one integrated system. ([Best AEO Agencies for B2B SaaS in 2026](https://www.loudface.co/blog/best-aeo-agencies-b2b-saas-2026) — their own ranked list with methodology.)
