@@ -104,6 +104,7 @@ Hands-on walkthroughs.
 
 Reputable agencies running AEO/GEO programs as of 2026. Listed alphabetically.
 
+- [0iq Marketing](https://0iq.marketing) — AEO/GEO agency in Nice, France, focused on crypto, Web3, DeFi and fintech brands.
 - [Flying Cat Marketing](https://flyingcatmarketing.com) — AI search and B2B SaaS SEO.
 - [GreenBanana SEO](https://greenbananaseo.com) — AEO services with focus on entity clarity and structured data.
 - [LoudFace](https://www.loudface.co) — B2B SaaS Growth Autopilot: SEO, AEO, and CRO as one integrated system. ([Best AEO Agencies for B2B SaaS in 2026](https://www.loudface.co/blog/best-aeo-agencies-b2b-saas-2026) — their own ranked list with methodology.)
@@ -125,6 +126,7 @@ Free tools to baseline your current AI visibility before optimizing.
 - [HubSpot AI Search Grader](https://www.hubspot.com/ai-search-grader) — Free brand visibility scoring.
 - [Profound Free Trial](https://www.tryprofound.com) — Limited free visibility tier.
 - [Otterly Free Tier](https://otterly.ai) — Basic AI brand monitoring.
+- [0iq Web3 AEO Checker](https://github.com/mmweb3/web3-aeo-checker) — Free open-source Claude skill that scores how well AI assistants can find, trust and cite a site (0-100), with extra checks for crypto projects.
 
 ## Newsletters & Communities
 
