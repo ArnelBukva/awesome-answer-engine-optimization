@@ -99,6 +99,7 @@ Hands-on walkthroughs.
 - [Zero-Click Content That Drives Revenue](https://www.loudface.co/blog/zero-click-content-that-drives-revenue) — Designing content for the no-click economy.
 - [How to Get Your Business Mentioned by ChatGPT](https://usemagna.com/blog/ai-search-strategies/business-mentioned-chatgpt) — *Magna*.
 - [How to Optimize for Google AI Overviews](https://usemagna.com/blog/ai-search-strategies/google-ai-overviews) — *Magna*.
+- [ai-agent-reach-check](https://github.com/djsean-dotcom/ai-agent-reach-check) - Open testing methodology for checking whether AI agents can reach and read a website: robots.txt group matching, live per-crawler fetches, a training vs search crawler split, and static HTML vs JavaScript readability. *Blynk Audit*.
 
 ## Agencies Specializing in AEO
 
