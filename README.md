@@ -69,6 +69,7 @@ Tools that measure, audit, or optimize AEO performance.
 - [HubSpot AI Search Grader](https://www.hubspot.com/ai-search-grader) — Free tool from HubSpot for AI search assessment.
 - [Bluefish AI](https://www.bluefish.ai) — Brand intelligence layer for AI conversations.
 - [Athena](https://www.askathena.ai) — Generative search analytics platform.
+- [Am I the Answer](https://amitheanswer.com) — AI visibility audit that checks whether ChatGPT, Perplexity, Google AI Overviews and Claude name a local business for its customers' questions, and shows which competitors are recommended instead.
 
 ## Schema & Structured Data
 
