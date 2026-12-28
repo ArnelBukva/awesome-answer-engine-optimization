@@ -125,6 +125,7 @@ Free tools to baseline your current AI visibility before optimizing.
 - [HubSpot AI Search Grader](https://www.hubspot.com/ai-search-grader) — Free brand visibility scoring.
 - [Profound Free Trial](https://www.tryprofound.com) — Limited free visibility tier.
 - [Otterly Free Tier](https://otterly.ai) — Basic AI brand monitoring.
+- [Gil Ben Zeev AI Visibility Checker](https://gilbenzeev.com/ai-check/) — Counts the words a non JavaScript AI crawler gets from your page and checks robots.txt for six AI bots.
 
 ## Newsletters & Communities
 
